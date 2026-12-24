@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[     49032,       1062]
-NotebookOptionsPosition[     47876,       1029]
-NotebookOutlinePosition[     48268,       1045]
-CellTagsIndexPosition[     48225,       1042]
+NotebookDataLength[     49053,       1061]
+NotebookOptionsPosition[     47892,       1028]
+NotebookOutlinePosition[     48289,       1044]
+CellTagsIndexPosition[     48246,       1041]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -73,7 +73,7 @@ Cell[BoxData[{
          RowBox[{"SetOptions", "[", 
           RowBox[{"#", ",", 
            RowBox[{"CellOpen", "->", "False"}]}], "]"}], "&"}], "/@", 
-        "cells"}], ";"}]}], "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+        "cells"}], ";"}]}], "]"}]}], ";"}], "\[IndentingNewLine]"}], "\n", 
  RowBox[{
   RowBox[{
    RowBox[{
@@ -96,7 +96,7 @@ Cell[BoxData[{
          RowBox[{"SetOptions", "[", 
           RowBox[{"#", ",", 
            RowBox[{"CellOpen", "->", "True"}]}], "]"}], "&"}], "/@", 
-        "cells"}], ";"}]}], "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+        "cells"}], ";"}]}], "]"}]}], ";"}], "\[IndentingNewLine]"}], "\n", 
  RowBox[{"Row", "[", 
   RowBox[{"{", 
    RowBox[{
@@ -113,7 +113,7 @@ Cell[BoxData[{
  InitializationCell->True,
  CellChangeTimes->{{3.953739875753336*^9, 3.953739876750622*^9}},
  CellLabel->
-  "In[1437]:=",ExpressionUUID->"afae65b9-8d3e-48ed-84ad-1a0b0c48bde5"],
+  "In[134]:=",ExpressionUUID->"afae65b9-8d3e-48ed-84ad-1a0b0c48bde5"],
 
 Cell[BoxData[
  TemplateBox[{
@@ -127,9 +127,9 @@ Cell[BoxData[
  CellChangeTimes->{3.993566012805838*^9, 3.993673655320961*^9, 
   3.993839448494781*^9, 4.0000271961852493`*^9, 4.0000273500499773`*^9, 
   4.000755246323201*^9, 4.003313953440525*^9, 4.004552611575316*^9, 
-  4.0052527694486017`*^9},
+  4.0052527694486017`*^9, 4.007133144419178*^9},
  CellLabel->
-  "Out[1441]=",ExpressionUUID->"ad5ed214-93ba-429c-8f8a-bea60f97e2ca"]
+  "Out[138]=",ExpressionUUID->"e73bee7f-5438-4b9d-95b6-9933b62bab33"]
 }, Open  ]],
 
 Cell[CellGroupData[{
@@ -623,7 +623,7 @@ Cell[BoxData[{
    3.993566178593807*^9}, {3.9935662325148706`*^9, 3.99356624325543*^9}, {
    3.9935662896610727`*^9, 3.9935663780249357`*^9}},
  CellLabel->
-  "In[1442]:=",ExpressionUUID->"c68e5943-aa2a-4b97-8ba1-630394e0e5c7"],
+  "In[139]:=",ExpressionUUID->"c68e5943-aa2a-4b97-8ba1-630394e0e5c7"],
 
 Cell[BoxData[
  TagBox[GridBox[{
@@ -638,7 +638,7 @@ Cell[BoxData[
            150, 144, 138, 132, 126, 120, 114, 108, 102, 96, 90, 84, 78, 72, 
           66, 60, 54, 48, 42, 36, 30, 24, 18, 12, 9, 6, 3, 2, 1}, ControlType -> 
           PopupMenu}}, Typeset`size$$ = {
-        1154.1479062499998`, {236.53399153645836`, 242.26592513020836`}}, 
+        1142.1479062499998`, {236.94999513258531`, 242.68192872633531`}}, 
         Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = 
         True, Typeset`keyframeActionsQ$$ = False, 
         Typeset`keyframeList$$ = {}}, 
@@ -656,13 +656,13 @@ $CellContext`filename$, $CellContext`plot$, $CellContext`updatedstr$}, \
 $CellContext`updatedstr$ = Style[
                StringTemplate["(updated: ``)"][
                 DateString[]], 
-               $CellContext`settings$547618[$CellContext`subtitlestyle]]; \
+               $CellContext`settings$193970[$CellContext`subtitlestyle]]; \
 $CellContext`tsxunnormalized$ = 
              Map[TimeSeriesWindow[#, {
                 Today - Quantity[$CellContext`x$$, "Months"], 
-                 Today}]& , $CellContext`tslist$547618]; $CellContext`tsx$ = 
+                 Today}]& , $CellContext`tslist$193970]; $CellContext`tsx$ = 
              If[
-               $CellContext`settings$547618[$CellContext`normalize], 
+               $CellContext`settings$193970[$CellContext`normalize], 
                
                Map[# 100/#[
                 "FirstValue"]& , $CellContext`tsxunnormalized$], \
@@ -684,11 +684,11 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$547618[$CellContext`summarystyle], {
+                    $CellContext`settings$193970[$CellContext`summarystyle], {
                     
                     Part[
                     ColorData[
-                    $CellContext`settings$547618[$CellContext`colorscheme], 
+                    $CellContext`settings$193970[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]], 
                    Spacer[60], 
@@ -702,43 +702,43 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$547618[$CellContext`rangestyle], {
+                    $CellContext`settings$193970[$CellContext`rangestyle], {
                     Part[
                     ColorData[
-                    $CellContext`settings$547618[$CellContext`colorscheme], 
+                    $CellContext`settings$193970[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]]}]& , $CellContext`tsx$]], 
-               $CellContext`settings$547618[$CellContext`plotfunction][$\
+               $CellContext`settings$193970[$CellContext`plotfunction][$\
 CellContext`tsx$, 
                 AspectRatio -> \
-$CellContext`settings$547618[$CellContext`aspectratio], 
+$CellContext`settings$193970[$CellContext`aspectratio], 
                 Background -> \
-$CellContext`settings$547618[$CellContext`background], 
+$CellContext`settings$193970[$CellContext`background], 
                 ImageMargins -> \
-$CellContext`settings$547618[$CellContext`imagemargins], 
+$CellContext`settings$193970[$CellContext`imagemargins], 
                 ImageSize -> \
-$CellContext`settings$547618[$CellContext`imagesize], 
-                Filling -> $CellContext`settings$547618[$CellContext`filling],
+$CellContext`settings$193970[$CellContext`imagesize], 
+                Filling -> $CellContext`settings$193970[$CellContext`filling],
                  
                 FillingStyle -> \
-$CellContext`settings$547618[$CellContext`fillingstyle], 
+$CellContext`settings$193970[$CellContext`fillingstyle], 
                 FrameTicksStyle -> \
-$CellContext`settings$547618[$CellContext`ticksstyle], FrameTicks -> All, 
+$CellContext`settings$193970[$CellContext`ticksstyle], FrameTicks -> All, 
                 GridLines -> {
-                  $CellContext`settings$547618[$CellContext`gridlinesx], 
-                  $CellContext`settings$547618[$CellContext`gridlinesy]}, 
-                Joined -> $CellContext`settings$547618[$CellContext`joined], 
+                  $CellContext`settings$193970[$CellContext`gridlinesx], 
+                  $CellContext`settings$193970[$CellContext`gridlinesy]}, 
+                Joined -> $CellContext`settings$193970[$CellContext`joined], 
                 LabelStyle -> \
-$CellContext`settings$547618[$CellContext`labelstyle], PlotLabel -> Column[{
+$CellContext`settings$193970[$CellContext`labelstyle], PlotLabel -> Column[{
                    Style["ETH/BTC price", 
-                    $CellContext`settings$547618[$CellContext`titlestyle]], 
+                    $CellContext`settings$193970[$CellContext`titlestyle]], 
                    Style[ToString[$CellContext`x$$] <> " months", 
-                    $CellContext`settings$547618[$CellContext`titlestyle]], \
+                    $CellContext`settings$193970[$CellContext`titlestyle]], \
 $CellContext`updatedstr$}, Center], 
                 PlotRange -> \
-$CellContext`settings$547618[$CellContext`plotrange]]}, 
+$CellContext`settings$193970[$CellContext`plotrange]]}, 
               Background -> \
-$CellContext`settings$547618[$CellContext`background]]], 
+$CellContext`settings$193970[$CellContext`background]]], 
           "Specifications" :> {{{$CellContext`x$$, 102, "Months: "}, {180, 
              174, 168, 162, 156, 150, 144, 138, 132, 126, 120, 114, 108, 102, 
              96, 90, 84, 78, 72, 66, 60, 54, 48, 42, 36, 30, 24, 18, 12, 9, 6,
@@ -746,7 +746,7 @@ $CellContext`settings$547618[$CellContext`background]]],
           "Options" :> {LabelStyle -> {14}, FrameMargins -> None}, 
           "DefaultOptions" :> {}],
          ImageSizeCache->{
-          1183.2479062499997`, {274.27359989132486`, 280.00553348507486`}},
+          1171.2479062499997`, {274.68960348745185`, 280.42153708120185`}},
          SingleEvaluation->True],
         Deinitialization:>None,
         DynamicModuleValues:>{},
@@ -767,7 +767,7 @@ $CellContext`settings$547618[$CellContext`background]]],
            Hold[$CellContext`x$$], 102, "Months: "}, {120, 114, 108, 102, 96, 
           90, 84, 78, 72, 66, 60, 54, 48, 42, 36, 30, 24, 18, 12, 9, 6, 3, 2, 
           1}, ControlType -> PopupMenu}}, Typeset`size$$ = {
-        1040., {235.11309309895825`, 240.84502669270825`}}, Typeset`update$$ =
+        1040., {235.52909669508526`, 241.26103028883526`}}, Typeset`update$$ =
          0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
         Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
         DynamicBox[Manipulate`ManipulateBoxes[
@@ -784,13 +784,13 @@ $CellContext`filename$, $CellContext`plot$, $CellContext`updatedstr$}, \
 $CellContext`updatedstr$ = Style[
                StringTemplate["(updated: ``)"][
                 DateString[]], 
-               $CellContext`settings$548277[$CellContext`subtitlestyle]]; \
+               $CellContext`settings$194636[$CellContext`subtitlestyle]]; \
 $CellContext`tsxunnormalized$ = 
              Map[TimeSeriesWindow[#, {
                 Today - Quantity[$CellContext`x$$, "Months"], 
-                 Today}]& , $CellContext`tslist$548277]; $CellContext`tsx$ = 
+                 Today}]& , $CellContext`tslist$194636]; $CellContext`tsx$ = 
              If[
-               $CellContext`settings$548277[$CellContext`normalize], 
+               $CellContext`settings$194636[$CellContext`normalize], 
                
                Map[# 100/#[
                 "FirstValue"]& , $CellContext`tsxunnormalized$], \
@@ -812,11 +812,11 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$548277[$CellContext`summarystyle], {
+                    $CellContext`settings$194636[$CellContext`summarystyle], {
                     
                     Part[
                     ColorData[
-                    $CellContext`settings$548277[$CellContext`colorscheme], 
+                    $CellContext`settings$194636[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]], 
                    Spacer[60], 
@@ -830,49 +830,48 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$548277[$CellContext`rangestyle], {
+                    $CellContext`settings$194636[$CellContext`rangestyle], {
                     Part[
                     ColorData[
-                    $CellContext`settings$548277[$CellContext`colorscheme], 
+                    $CellContext`settings$194636[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]]}]& , $CellContext`tsx$]], 
-               $CellContext`settings$548277[$CellContext`plotfunction][$\
+               $CellContext`settings$194636[$CellContext`plotfunction][$\
 CellContext`tsx$, 
                 AspectRatio -> \
-$CellContext`settings$548277[$CellContext`aspectratio], 
+$CellContext`settings$194636[$CellContext`aspectratio], 
                 Background -> \
-$CellContext`settings$548277[$CellContext`background], 
+$CellContext`settings$194636[$CellContext`background], 
                 ImageMargins -> \
-$CellContext`settings$548277[$CellContext`imagemargins], 
+$CellContext`settings$194636[$CellContext`imagemargins], 
                 ImageSize -> \
-$CellContext`settings$548277[$CellContext`imagesize], 
-                Filling -> $CellContext`settings$548277[$CellContext`filling],
+$CellContext`settings$194636[$CellContext`imagesize], 
+                Filling -> $CellContext`settings$194636[$CellContext`filling],
                  FillingStyle -> \
-$CellContext`settings$548277[$CellContext`fillingstyle], 
+$CellContext`settings$194636[$CellContext`fillingstyle], 
                 FrameTicksStyle -> \
-$CellContext`settings$548277[$CellContext`ticksstyle], FrameTicks -> All, 
+$CellContext`settings$194636[$CellContext`ticksstyle], FrameTicks -> All, 
                 GridLines -> {
-                  $CellContext`settings$548277[$CellContext`gridlinesx], 
-                  $CellContext`settings$548277[$CellContext`gridlinesy]}, 
-                Joined -> $CellContext`settings$548277[$CellContext`joined], 
+                  $CellContext`settings$194636[$CellContext`gridlinesx], 
+                  $CellContext`settings$194636[$CellContext`gridlinesy]}, 
+                Joined -> $CellContext`settings$194636[$CellContext`joined], 
                 LabelStyle -> \
-$CellContext`settings$548277[$CellContext`labelstyle], PlotLabel -> Column[{
+$CellContext`settings$194636[$CellContext`labelstyle], PlotLabel -> Column[{
                    Style["ETH price", 
-                    $CellContext`settings$548277[$CellContext`titlestyle]], 
+                    $CellContext`settings$194636[$CellContext`titlestyle]], 
                    Style[ToString[$CellContext`x$$] <> " months", 
-                    $CellContext`settings$548277[$CellContext`titlestyle]], \
+                    $CellContext`settings$194636[$CellContext`titlestyle]], \
 $CellContext`updatedstr$}, Center], 
                 PlotRange -> \
-$CellContext`settings$548277[$CellContext`plotrange]]}, 
+$CellContext`settings$194636[$CellContext`plotrange]]}, 
               Background -> \
-$CellContext`settings$548277[$CellContext`background]]], 
+$CellContext`settings$194636[$CellContext`background]]], 
           "Specifications" :> {{{$CellContext`x$$, 102, "Months: "}, {120, 
              114, 108, 102, 96, 90, 84, 78, 72, 66, 60, 54, 48, 42, 36, 30, 
              24, 18, 12, 9, 6, 3, 2, 1}}}, 
           "Options" :> {LabelStyle -> {14}, FrameMargins -> None}, 
           "DefaultOptions" :> {}],
-         ImageSizeCache->{1069.1, {272.85270145382475`, 278.58463504757475`}},
-         
+         ImageSizeCache->{1069.1, {273.2687050499518, 279.0006386437018}},
          SingleEvaluation->True],
         Deinitialization:>None,
         DynamicModuleValues:>{},
@@ -894,7 +893,7 @@ $CellContext`settings$548277[$CellContext`background]]],
            150, 144, 138, 132, 126, 120, 114, 108, 102, 96, 90, 84, 78, 72, 
           66, 60, 54, 48, 42, 36, 30, 24, 18, 12, 9, 6, 3, 2, 1}, ControlType -> 
           PopupMenu}}, Typeset`size$$ = {
-        1040., {229.39651323784256`, 235.12844683159256`}}, Typeset`update$$ =
+        1040., {229.81251683396957`, 235.54445042771957`}}, Typeset`update$$ =
          0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
         Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
         DynamicBox[Manipulate`ManipulateBoxes[
@@ -911,13 +910,13 @@ $CellContext`filename$, $CellContext`plot$, $CellContext`updatedstr$}, \
 $CellContext`updatedstr$ = Style[
                StringTemplate["(updated: ``)"][
                 DateString[]], 
-               $CellContext`settings$548936[$CellContext`subtitlestyle]]; \
+               $CellContext`settings$195295[$CellContext`subtitlestyle]]; \
 $CellContext`tsxunnormalized$ = 
              Map[TimeSeriesWindow[#, {
                 Today - Quantity[$CellContext`x$$, "Months"], 
-                 Today}]& , $CellContext`tslist$548936]; $CellContext`tsx$ = 
+                 Today}]& , $CellContext`tslist$195295]; $CellContext`tsx$ = 
              If[
-               $CellContext`settings$548936[$CellContext`normalize], 
+               $CellContext`settings$195295[$CellContext`normalize], 
                
                Map[# 100/#[
                 "FirstValue"]& , $CellContext`tsxunnormalized$], \
@@ -939,11 +938,11 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$548936[$CellContext`summarystyle], {
+                    $CellContext`settings$195295[$CellContext`summarystyle], {
                     
                     Part[
                     ColorData[
-                    $CellContext`settings$548936[$CellContext`colorscheme], 
+                    $CellContext`settings$195295[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]], 
                    Spacer[60], 
@@ -957,50 +956,49 @@ $CellContext`tsxunnormalized$]; Column[{
                     Max[#]]]}, 
                     Spacer[20]], 
                     Join[
-                    $CellContext`settings$548936[$CellContext`rangestyle], {
+                    $CellContext`settings$195295[$CellContext`rangestyle], {
                     Part[
                     ColorData[
-                    $CellContext`settings$548936[$CellContext`colorscheme], 
+                    $CellContext`settings$195295[$CellContext`colorscheme], 
                     "ColorList"], 
                     First[#2]]}]]}]& , $CellContext`tsx$]], 
-               $CellContext`settings$548936[$CellContext`plotfunction][$\
+               $CellContext`settings$195295[$CellContext`plotfunction][$\
 CellContext`tsx$, 
                 AspectRatio -> \
-$CellContext`settings$548936[$CellContext`aspectratio], 
+$CellContext`settings$195295[$CellContext`aspectratio], 
                 Background -> \
-$CellContext`settings$548936[$CellContext`background], 
+$CellContext`settings$195295[$CellContext`background], 
                 ImageMargins -> \
-$CellContext`settings$548936[$CellContext`imagemargins], 
+$CellContext`settings$195295[$CellContext`imagemargins], 
                 ImageSize -> \
-$CellContext`settings$548936[$CellContext`imagesize], 
-                Filling -> $CellContext`settings$548936[$CellContext`filling],
+$CellContext`settings$195295[$CellContext`imagesize], 
+                Filling -> $CellContext`settings$195295[$CellContext`filling],
                  FillingStyle -> \
-$CellContext`settings$548936[$CellContext`fillingstyle], 
+$CellContext`settings$195295[$CellContext`fillingstyle], 
                 FrameTicksStyle -> \
-$CellContext`settings$548936[$CellContext`ticksstyle], FrameTicks -> All, 
+$CellContext`settings$195295[$CellContext`ticksstyle], FrameTicks -> All, 
                 GridLines -> {
-                  $CellContext`settings$548936[$CellContext`gridlinesx], 
-                  $CellContext`settings$548936[$CellContext`gridlinesy]}, 
-                Joined -> $CellContext`settings$548936[$CellContext`joined], 
+                  $CellContext`settings$195295[$CellContext`gridlinesx], 
+                  $CellContext`settings$195295[$CellContext`gridlinesy]}, 
+                Joined -> $CellContext`settings$195295[$CellContext`joined], 
                 LabelStyle -> \
-$CellContext`settings$548936[$CellContext`labelstyle], PlotLabel -> Column[{
+$CellContext`settings$195295[$CellContext`labelstyle], PlotLabel -> Column[{
                    Style["BTC price", 
-                    $CellContext`settings$548936[$CellContext`titlestyle]], 
+                    $CellContext`settings$195295[$CellContext`titlestyle]], 
                    Style[ToString[$CellContext`x$$] <> " months", 
-                    $CellContext`settings$548936[$CellContext`titlestyle]], \
+                    $CellContext`settings$195295[$CellContext`titlestyle]], \
 $CellContext`updatedstr$}, Center], 
                 PlotRange -> \
-$CellContext`settings$548936[$CellContext`plotrange]]}, 
+$CellContext`settings$195295[$CellContext`plotrange]]}, 
               Background -> \
-$CellContext`settings$548936[$CellContext`background]]], 
+$CellContext`settings$195295[$CellContext`background]]], 
           "Specifications" :> {{{$CellContext`x$$, 102, "Months: "}, {180, 
              174, 168, 162, 156, 150, 144, 138, 132, 126, 120, 114, 108, 102, 
              96, 90, 84, 78, 72, 66, 60, 54, 48, 42, 36, 30, 24, 18, 12, 9, 6,
               3, 2, 1}}}, 
           "Options" :> {LabelStyle -> {14}, FrameMargins -> None}, 
           "DefaultOptions" :> {}],
-         ImageSizeCache->{1069.1, {267.13612159270906`, 272.86805518645906`}},
-         
+         ImageSizeCache->{1069.1, {267.5521251888361, 273.2840587825861}},
          SingleEvaluation->True],
         Deinitialization:>None,
         DynamicModuleValues:>{},
@@ -1021,14 +1019,15 @@ $CellContext`settings$548936[$CellContext`background]]],
    3.993566299048134*^9, 3.993566328809743*^9}, {3.993566366110182*^9, 
    3.9935663816922483`*^9}, 3.993673658949991*^9, 3.993839449882077*^9, 
    4.0000272000229807`*^9, 4.000027351362224*^9, 4.000755247633945*^9, 
-   4.003313955318076*^9, 4.0045526129248123`*^9, 4.005252772618351*^9},
+   4.003313955318076*^9, 4.0045526129248123`*^9, 4.005252772618351*^9, 
+   4.007133146012227*^9},
  CellLabel->
-  "Out[1455]=",ExpressionUUID->"5b0d3b9e-c3dc-4ca2-984b-58196ff838a5"]
+  "Out[152]=",ExpressionUUID->"d9fd8ae3-0d7e-4408-8e6f-a06d9668d9df"]
 }, Open  ]]
 }, Open  ]]
 },
-WindowSize->{1475, 1465},
-WindowMargins->{{0, Automatic}, {Automatic, 0}},
+WindowSize->{2133, 1741},
+WindowMargins->{{Automatic, 530}, {1329, Automatic}},
 FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) (July 2, 2026)",
 StyleDefinitions->"Default.nb",
 ExpressionUUID->"1244a80b-ccb4-4628-b7a0-c695fec4fa20"
@@ -1052,16 +1051,16 @@ Cell[765, 28, 171, 3, 33, "Output",ExpressionUUID->"1355b71f-8f98-45e5-a416-1914
 Cell[CellGroupData[{
 Cell[973, 36, 202, 4, 96, "Title",ExpressionUUID->"ec59046e-4cb5-4c4b-a00f-0c53f36cfe23"],
 Cell[CellGroupData[{
-Cell[1200, 44, 2512, 71, 19, "Input",ExpressionUUID->"afae65b9-8d3e-48ed-84ad-1a0b0c48bde5",
+Cell[1200, 44, 2511, 71, 19, "Input",ExpressionUUID->"afae65b9-8d3e-48ed-84ad-1a0b0c48bde5",
  CellOpen->False,
  InitializationCell->True],
-Cell[3715, 117, 752, 14, 58, "Output",ExpressionUUID->"ad5ed214-93ba-429c-8f8a-bea60f97e2ca"]
+Cell[3714, 117, 773, 14, 44, "Output",ExpressionUUID->"e73bee7f-5438-4b9d-95b6-9933b62bab33"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[4504, 136, 23913, 489, 19, "Input",ExpressionUUID->"c68e5943-aa2a-4b97-8ba1-630394e0e5c7",
+Cell[4524, 136, 23912, 489, 19, "Input",ExpressionUUID->"c68e5943-aa2a-4b97-8ba1-630394e0e5c7",
  CellOpen->False,
  InitializationCell->True],
-Cell[28420, 627, 19428, 398, 1686, "Output",ExpressionUUID->"5b0d3b9e-c3dc-4ca2-984b-58196ff838a5"]
+Cell[28439, 627, 19425, 397, 1675, "Output",ExpressionUUID->"d9fd8ae3-0d7e-4408-8e6f-a06d9668d9df"]
 }, Open  ]]
 }, Open  ]]
 }
